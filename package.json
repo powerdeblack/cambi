@@ -7,7 +7,9 @@
     "devnet:price": "tsx scripts/update-price.ts",
     "devnet:e2e": "tsx scripts/e2e-devnet.ts",
     "devnet:maintain": "tsx scripts/maintain-liquidity.ts",
-    "devnet:retire-sponsor": "tsx scripts/retire-sponsor.ts"
+    "devnet:retire-sponsor": "tsx scripts/retire-sponsor.ts",
+    "gateway:test": "tsx --test services/gateway/test/*.test.ts",
+    "gateway:dev": "tsx services/gateway/src/server.ts"
   },
   "dependencies": {
     "@coral-xyz/anchor": "0.31.1",
