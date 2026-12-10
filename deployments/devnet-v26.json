@@ -3,7 +3,7 @@
   "version": "2.6",
   "rpc": "https://api.devnet.solana.com",
   "createdAt": "2026-10-28T12:30:53.541Z",
-  "updatedAt": "2026-12-09T04:43:54.535Z",
+  "updatedAt": "2026-12-10T04:43:56.417Z",
   "programId": "8b6oXzaazxCm7SrPNi6A3deyY8eftZRrx5bDoL55FeKA",
   "guardianProgramId": "2pxrxRUENAopmSjet6mwieussPutCR52ja5ygLL9FpE2",
   "pool": "9M2dP4qVM9ywYGY2MaDfiZkQcH7MX2NApgZmauX31v76",
@@ -37,6 +37,15 @@
       "62nvZpcPZUvpfdsgZ2PbKRW8jXkZEzmT73EXT36caYTf"
     ],
     "validations": [
+      {
+        "index": 21,
+        "action": "Cotação R$ 5.7363 → R$ 5.6887 (Coinbase 5.6779, Mercado Bitcoin 5.7024 (fora), ExchangeRate-API 5.6899, BCE (Frankfurter) 5.6887)",
+        "at": "2026-12-10T04:43:56.417Z",
+        "approvals": 7,
+        "createSignature": "2b3ajbPoH2mqJZgsGA7nMxR5keWVBJynLA4iMWmYqqjPB9ZmmGmuhYG39Z3Z8BZT6VJpsD5FpW4b8yYqYqwpcrsm",
+        "approveSignature": "bpw7BvGLVtxFYcRXCApp4n7uu39mfm4baoS89JKx7wvG5fSSk6ujAM1eVwnaXHh8qJjw4yj24Ao31riZo4qADeh",
+        "executeSignature": "sGh7owU5w4STWMPiwQTbu3EAdvwd7jnoxGAoD16QYP7UJmMSnmJDe4TbBoShLY1k1zvQcqZSw3LjbpnibRKYsJr"
+      },
       {
         "index": 20,
         "action": "Cotação R$ 5.6903 → R$ 5.7363 (Coinbase 5.7108 (fora), Mercado Bitcoin 5.7434, ExchangeRate-API 5.7293, BCE (Frankfurter) 5.7637 (fora))",
